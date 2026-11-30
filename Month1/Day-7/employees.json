@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Hariharan",
+        "emp_id": 101,
+        "salary": 27000.0
+    },
+    {
+        "name": "Guna",
+        "emp_id": 102,
+        "salary": 25000.0
+    }
+]
