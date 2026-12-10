@@ -1,0 +1,42 @@
+[
+    {
+        "role": "user",
+        "content": "You: Hi, my name is Hari"
+    },
+    {
+        "role": "assistant",
+        "content": "Hi Hari, what's on your mind today?"
+    },
+    {
+        "role": "user",
+        "content": "You: I am learning Agentic AI"
+    },
+    {
+        "role": "assistant",
+        "content": "Agentic AI is a fascinating field that's pushing the boundaries of artificial intelligence. What specific aspects of agentic AI are you learning about? Are you exploring topics like human-robot interaction, autonomy, or decision-making?"
+    },
+    {
+        "role": "user",
+        "content": "You: exit"
+    },
+    {
+        "role": "assistant",
+        "content": "You've exited the conversation. If you have any other questions or need help with anything else, feel free to ask!"
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Hari."
+    },
+    {
+        "role": "user",
+        "content": "What am I learning?"
+    },
+    {
+        "role": "assistant",
+        "content": "You're learning about Agentic AI, a field that focuses on creating intelligent systems that exhibit autonomy and decision-making capabilities, similar to humans."
+    }
+]
